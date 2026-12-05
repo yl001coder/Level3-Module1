@@ -1,6 +1,16 @@
 package _00_Intro_To_ArrayLists;
 
-public class _02_GuestBook {
+import javax.swing.JButton;
+import javax.swing.JOptionPane;
+import javax.swing.JFrame;
+import javax.swing.JPanel;
+
+import java.awt.event.ActionEvent;
+import java.awt.event.ActionListener;
+
+import java.util.ArrayList;
+
+public class _02_GuestBook implements ActionListener{
     /*
      * Create a GUI with two buttons. One button reads "Add Name" and the other
      * button reads "View Names". When the add name button is clicked, display
@@ -13,5 +23,35 @@ public class _02_GuestBook {
      * Guest #3: Greg Ganders
      * Guest #4: Donny Doners
      */
-
+	
+	ArrayList<String> names = new ArrayList<String>();
+	JButton addName = new JButton();
+	JPanel panel = new JPanel();
+	JFrame frame = new JFrame();
+	JButton viewNames = new JButton();
+	
+	public void run() {
+		
+	}
+	
+	
+	@Override
+	public void actionPerformed(ActionEvent e) {
+		// TODO Auto-generated method stub
+		JButton button = (JButton) e.getSource();
+		
+		if(button == addName) {
+			String name = JOptionPane.showInputDialog(panel,"What name would you like to add?");
+			names.add(name);
+			
+		}
+		if(button == viewNames) {
+			
+		}
+	}
+	
+	public static void main(String[] chips) {
+		
+	}
+	
 }
