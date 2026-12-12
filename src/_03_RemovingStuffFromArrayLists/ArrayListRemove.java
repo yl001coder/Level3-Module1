@@ -23,9 +23,9 @@ public class ArrayListRemove {
     // 1. Write a method that removes the dirt in the yard and returns the
     //    ArrayList
     public static ArrayList<Stuff> cleanOutTheYard( ArrayList<Stuff> yard ) {
-        for(int i = 0; i < yard.size();i++) {
-        	if(yard.get(i).equals("dirt")) {
-        		yard.remove(i);
+        for(Stuff s: yard) {
+        	if() {
+        		
         	}
         }
         return yard;

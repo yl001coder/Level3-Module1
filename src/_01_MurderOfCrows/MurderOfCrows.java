@@ -20,13 +20,16 @@ public class MurderOfCrows {
         //    guilty Crow.
     	for(Crow pizza:theMurder) {
     		ArrayList<String> food = pizza.getStomachContents();
-    		if(food.equals("diamond")) {
-    			System.out.println(pizza);
-    			System.out.println("Innocent Crows Murdered: " + murders);
+    		for(String m:food) {
+    			if(m.equals("diamond")) {
+        			System.out.println(pizza.getName());
+        			System.out.println("Innocent Crows Murdered: " + murders);
+        		}
+        		else {
+        			murders++;
+        		}
     		}
-    		else {
-    			murders++;
-    		}
+    		
     		
     	}
         // 2. How many innocent crows had to die before the diamond was found?

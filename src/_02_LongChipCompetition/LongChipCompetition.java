@@ -12,9 +12,13 @@ public class LongChipCompetition {
      * your search.
      */
     private ArrayList<Beatle> theBeatles = new ArrayList<Beatle>();
+    double f = 0;
+    
 
     public static void main(String[] args) {
         LongChipCompetition lcc = new LongChipCompetition();
+        lcc.initializeBeatles();
+        lcc.chips();
 
     }
 
@@ -31,6 +35,27 @@ public class LongChipCompetition {
 
     public ArrayList<Beatle> getTheBand(){
         return theBeatles;
+    }
+    public void chips(){
+    	for(Beatle b: theBeatles) {
+    		ArrayList<Chip> chips = b.getChips();
+    		for(Chip c:chips) {
+    			if(c.getLength()>f) {
+    				f = c.getLength();
+    			}
+    		}
+    	}
+    	for(Beatle btl:theBeatles) {
+			ArrayList<Chip> chep = btl.getChips();
+			ArrayList<Double> bean = new ArrayList<Double>();
+			for(Chip che:chep) {
+				double deh = che.getLength();
+					if(deh == f) {
+						System.out.println(btl.getName());
+					}
+			}
+		}
+    	
     }
 }
 
